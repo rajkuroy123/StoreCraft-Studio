@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.impeccable/
+tsconfig.tsbuildinfo
+StoreCraft Studio Production/
+StoreCraft Studio Production.zip
+*.log
+.DS_Store

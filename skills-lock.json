@@ -1,0 +1,15 @@
+{
+  "skills": {
+    "apple-design": {
+      "computedHash": "163ba8b42c7d9d5ccb08674266d4727c9ec610b9d876c906b1f29ce5e0d933da",
+      "source": "C:/Users/Raj/.gemini/antigravity/brain/18048d9d-57fa-4b78-8064-5d22bb39aee8/scratch/repo/skills-main",
+      "sourceType": "local"
+    },
+    "impeccable": {
+      "computedHash": "aa961604eb0ff06cbb77a93957b8cdf3d250a9effcd76ef034f8504ef668a340",
+      "source": "C:/Users/Raj/.gemini/antigravity/brain/18048d9d-57fa-4b78-8064-5d22bb39aee8/scratch/impeccable/repo/impeccable-main",
+      "sourceType": "local"
+    }
+  },
+  "version": 2
+}
